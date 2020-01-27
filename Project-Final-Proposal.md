@@ -10,6 +10,10 @@ DynoTypo is a classic speed typing game which generally tests how fast a user ca
 ### Bonus MVPs
     1. LeaderBoard with top scores, if player beats top score asks for name.
 
+##WireFrame
+
+[[https://github.com/samisherif95/DynoTypo/blob/master/assets/images/DynoTypo%402x.png|alt=wireframe]]
+
 ## Architectures and Technologies
     JavaScript, Canvas, and hosted on Heroku
 
